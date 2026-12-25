@@ -14,8 +14,7 @@ spec:
         app: guestbook-ui
     spec:
       containers:
-        - image:  gcrxio/gcr.io_google-samples_gb-frontend
-          tag: v5
+        - image: platform9/gb-frontend:v5
           name: guestbook-ui
           ports:
             - containerPort: 80
